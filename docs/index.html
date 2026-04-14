@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="lt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zmogo medaliai</title>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/openseadragon/4.1.0/openseadragon.min.js"></script>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { background: #000; color: #fff; font-family: sans-serif; }
+    header { padding: 12px 20px; background: #111; border-bottom: 1px solid #333; }
+    header h1 { font-size: 1.1rem; color: #3ddc84; }
+    #viewer { width: 100vw; height: calc(100vh - 49px); }
+  </style>
+</head>
+<body>
+  <header><h1>â¬¡ INGRESS MISSION MEDALS â€Zmogas</h1></header>
+  <div id="viewer"></div>
+  <script>
+    OpenSeadragon({
+      id: "viewer",
+      prefixUrl: "https://cdnjs.cloudflare.com/ajax/libs/openseadragon/4.1.0/images/",
+      tileSources: "image.dzi",
+      showNavigator: true,
+      navigatorPosition: "TOP_LEFT",
+      animationTime: 0.3,
+      constrainDuringPan: true,
+      maxZoomPixelRatio: 2,
+      minZoomImageRatio: 0.5,
+      zoomPerScroll: 1.4,
+      showNavigationControl: false,
+    });
+  </script>
+</body>
+</html>
